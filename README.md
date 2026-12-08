@@ -3,6 +3,7 @@
 🎓 Internet & Network Technology Student  
 🔐 Passionate about cybersecurity, especially network security and penetration testing  
 📚 Documenting my learning journey through notes, write-ups and small projects
+
 ---
 - Networking fundamentals (TCP/IP, network access basics)
 - Network attacks in lab environments (MITM, Wi-Fi security testing)
