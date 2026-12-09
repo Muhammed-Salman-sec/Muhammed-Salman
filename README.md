@@ -23,5 +23,6 @@ Coming soon: CTF write-ups, security notes and Python tools.
 
 ## 📫 Connect With Me
 [LinkedIn](https://www.linkedin.com/in/muhammed-salman-b1b945448/)
+[TryHackMe](https://tryhackme.com/p/manager7625?roomsTab=completed-rooms)
 
 > ⚠️ All security work shared here is performed only in my own lab environment or on authorized platforms, for educational purposes.
